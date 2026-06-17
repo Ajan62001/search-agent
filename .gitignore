@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Agent runtime data (notes, OCR cache, indexes) lives in ~/.search_agent
+.search_agent/
+
+# OS / editor
+.DS_Store
+*.swp
